@@ -1,0 +1,29 @@
+{
+  "name": "eduminds-tt1-metas-poupanca",
+  "version": "1.0.0",
+  "description": "Módulo de metas de poupança em TypeScript - Desafio TT-1 EduMind$",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xRonaldoRDx/eduminds-tt1-metas-poupanca.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/xRonaldoRDx/eduminds-tt1-metas-poupanca/issues"
+  },
+  "homepage": "https://github.com/xRonaldoRDx/eduminds-tt1-metas-poupanca#readme",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}

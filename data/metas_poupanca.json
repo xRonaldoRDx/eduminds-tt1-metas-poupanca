@@ -1,0 +1,246 @@
+{
+  "metas": [
+    {
+      "estudanteId": "E01",
+      "descricao": "Fone de ouvido",
+      "valorMeta": 200.0
+    },
+    {
+      "estudanteId": "E02",
+      "descricao": "Curso de desenho online",
+      "valorMeta": 300.0
+    },
+    {
+      "estudanteId": "E03",
+      "descricao": "Mochila nova",
+      "valorMeta": 150.0
+    },
+    {
+      "estudanteId": "E04",
+      "descricao": "Ingresso de show",
+      "valorMeta": 180.0
+    },
+    {
+      "estudanteId": "E05",
+      "descricao": "Livro de programação",
+      "valorMeta": 120.0
+    },
+    {
+      "estudanteId": "E06",
+      "descricao": "Bicicleta usada",
+      "valorMeta": 100.0
+    },
+    {
+      "estudanteId": "E07",
+      "descricao": "Jogo de videogame",
+      "valorMeta": 250.0
+    },
+    {
+      "estudanteId": "E08",
+      "descricao": "Tênis de corrida",
+      "valorMeta": 90.0
+    }
+  ],
+  "movimentacoes": [
+    {
+      "id": "M001",
+      "estudanteId": "E01",
+      "data": "2026-11-02",
+      "tipo": "deposito",
+      "categoria": "mesada",
+      "valor": 30.0
+    },
+    {
+      "id": "M002",
+      "estudanteId": "E01",
+      "data": "2026-11-10",
+      "tipo": "deposito",
+      "categoria": "trabalho",
+      "valor": 25.0
+    },
+    {
+      "id": "M003",
+      "estudanteId": "E01",
+      "data": "2026-11-12",
+      "tipo": "retirada",
+      "categoria": "lanche",
+      "valor": 10.0
+    },
+    {
+      "id": "M004",
+      "estudanteId": "E01",
+      "data": "2026-11-17",
+      "tipo": "deposito",
+      "categoria": "presente",
+      "valor": 50.0
+    },
+    {
+      "id": "M005",
+      "estudanteId": "E01",
+      "data": "2026-11-24",
+      "tipo": "deposito",
+      "categoria": "mesada",
+      "valor": 20.0
+    },
+    {
+      "id": "M006",
+      "estudanteId": "E02",
+      "data": "2026-11-03",
+      "tipo": "deposito",
+      "categoria": "mesada",
+      "valor": 40.0
+    },
+    {
+      "id": "M007",
+      "estudanteId": "E02",
+      "data": "2026-11-18",
+      "tipo": "deposito",
+      "categoria": "venda",
+      "valor": 35.0
+    },
+    {
+      "id": "M008",
+      "estudanteId": "E02",
+      "data": "2026-11-26",
+      "tipo": "deposito",
+      "categoria": "mesada",
+      "valor": 40.0
+    },
+    {
+      "id": "M009",
+      "estudanteId": "E02",
+      "data": "2026-11-27",
+      "tipo": "retirada",
+      "categoria": "transporte",
+      "valor": 15.0
+    },
+    {
+      "id": "M010",
+      "estudanteId": "E04",
+      "data": "2026-11-05",
+      "tipo": "deposito",
+      "categoria": "mesada",
+      "valor": 20.0
+    },
+    {
+      "id": "M011",
+      "estudanteId": "E04",
+      "data": "2026-11-06",
+      "tipo": "retirada",
+      "categoria": "cinema",
+      "valor": 25.0
+    },
+    {
+      "id": "M012",
+      "estudanteId": "E04",
+      "data": "2026-11-14",
+      "tipo": "retirada",
+      "categoria": "lanche",
+      "valor": 12.5
+    },
+    {
+      "id": "M013",
+      "estudanteId": "E05",
+      "data": "2026-11-08",
+      "tipo": "deposito",
+      "categoria": "mesada",
+      "valor": 30.0
+    },
+    {
+      "id": "M014",
+      "estudanteId": "E05",
+      "data": "2026-11-09",
+      "tipo": "deposito",
+      "categoria": "trabalho",
+      "valor": 30.0
+    },
+    {
+      "id": "M015",
+      "estudanteId": "E06",
+      "data": "2026-11-11",
+      "tipo": "deposito",
+      "categoria": "trabalho",
+      "valor": 40.0
+    },
+    {
+      "id": "M016",
+      "estudanteId": "E06",
+      "data": "2026-10-27",
+      "tipo": "deposito",
+      "categoria": "mesada",
+      "valor": 35.0
+    },
+    {
+      "id": "M017",
+      "estudanteId": "E06",
+      "data": "2026-11-19",
+      "tipo": "deposito",
+      "categoria": "venda",
+      "valor": 45.0
+    },
+    {
+      "id": "M018",
+      "estudanteId": "E06",
+      "data": "2026-11-03",
+      "tipo": "deposito",
+      "categoria": "presente",
+      "valor": 30.0
+    },
+    {
+      "id": "M019",
+      "estudanteId": "E07",
+      "data": "2026-11-04",
+      "tipo": "retirada",
+      "categoria": "lanche",
+      "valor": 8.0
+    },
+    {
+      "id": "M020",
+      "estudanteId": "E07",
+      "data": "2026-11-21",
+      "tipo": "retirada",
+      "categoria": "jogo",
+      "valor": 15.0
+    },
+    {
+      "id": "M021",
+      "estudanteId": "E08",
+      "data": "2026-11-16",
+      "tipo": "deposito",
+      "categoria": "mesada",
+      "valor": 10.1
+    },
+    {
+      "id": "M022",
+      "estudanteId": "E08",
+      "data": "2026-11-18",
+      "tipo": "deposito",
+      "categoria": "mesada",
+      "valor": 20.2
+    },
+    {
+      "id": "M023",
+      "estudanteId": "E08",
+      "data": "2026-11-22",
+      "tipo": "deposito",
+      "categoria": "venda",
+      "valor": 14.7
+    },
+    {
+      "id": "M024",
+      "estudanteId": "E09",
+      "data": "2026-11-09",
+      "tipo": "deposito",
+      "categoria": "mesada",
+      "valor": 50.0
+    },
+    {
+      "id": "M025",
+      "estudanteId": "E09",
+      "data": "2026-11-16",
+      "tipo": "deposito",
+      "categoria": "mesada",
+      "valor": 50.0
+    }
+  ]
+}
